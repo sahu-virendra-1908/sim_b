@@ -1,0 +1,5 @@
+module.exports = {
+  MAX_ATTACKS_PER_PLAYER: 3,
+  MAX_ATTACKS_PER_TARGET: 3,
+  DEFENSE_TIME_MS: 5 * 60 * 1000
+};
